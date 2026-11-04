@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ameya Joshi - Electronics and Telecommunication engineer working on VLSI, FPGA, embedded systems and edge AI." />
+  <title>Ameya Joshi | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="bar">
+    <a class="logo" href="#top">Ameya Joshi</a>
+    <nav aria-label="Primary">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#papers">Papers</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>I build chips, boards and the software that talks to them.</h1>
+        <p>Electronics and Telecommunication graduate from SPIT Mumbai, working across VLSI, FPGA, embedded firmware and edge AI.</p>
+        <div class="actions">
+          <a class="btn solid" href="https://github.com/1mbot" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/ameya-joshi-extc" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn" href="mailto:joshiameya4@gmail.com">Email</a>
+          <a class="btn" href="resume/AMEYA_JOSHI_CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+
+      <figure class="chip" aria-label="Ameya Joshi drawn as an integrated circuit package">
+        <ul class="pins left">
+          <li><span>VLSI</span></li><li><span>C++</span></li><li><span>FPGA</span></li><li><span>Verilog</span></li>
+        </ul>
+        <div class="die">
+          <i class="dot"></i>
+          <strong>AJ-2026</strong>
+          <span>Ameya Joshi</span>
+          <small>B.Tech E&amp;TC, CGPA 8.94</small>
+        </div>
+        <ul class="pins right">
+          <li><span>Edge AI</span></li><li><span>EPICS</span></li><li><span>STM32</span></li><li><span>Python</span></li>
+        </ul>
+      </figure>
+    </section>
+
+    <section id="experience" class="block">
+      <h2>Experience</h2>
+      <div class="content">
+        <article class="entry">
+          <header>
+            <h3>Research Intern, Tata Institute of Fundamental Research</h3>
+            <p class="when">Jan 2025 - Jun 2025, Mumbai</p>
+          <p class="links"><a href="https://drive.google.com/file/d/1OSeClwDe6ZDuFvLAYxBgoHxN7VSkP7Cm/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Internship certificate</a><a href="https://doi.org/10.1109/ICONAT66879.2025.11362674" target="_blank" rel="noopener noreferrer">Published paper</a></p>
+          </header>
+          <ul>
+            <li>Built EPICS remote-control interfaces for the Steerer Power Supply and an oscilloscope at the Pelletron Linac Facility.</li>
+            <li>Added 16-bit precision current control using the supply's ADC, plus StreamDevice oscilloscope support for multi-channel waveform capture.</li>
+            <li>Wrote SCPI instrument communication and a live waveform viewer in Python with PyEpics.</li>
+            <li>Helped bring up a Red Pitaya (Zynq-7010) data acquisition system for gamma-ray detectors and learned time-coincidence measurement.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <header>
+            <h3>Student Mentor, New Beginnings Mentorship Program</h3>
+            <p class="when">2024 - 2025, SPIT Mumbai</p>
+          <p class="links"><a href="https://drive.google.com/file/d/1Se79gaUOziDc7YeqN53yO-mvJZs4xxrV/view?usp=sharing" target="_blank" rel="noopener noreferrer">Certificate</a></p>
+          </header>
+          <ul><li>Guided junior undergraduates through academics and the transition into college.</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="block">
+      <h2>Projects</h2>
+      <div class="content">
+        <p class="hint">Select a project to read the details.</p>
+
+        <details class="proj" open>
+          <summary><span class="t">Smart Buoy for Microplastic Detection</span><span class="d">Jul 2025 - May 2026</span></summary>
+          <p class="tags">STM32, ESP32, Embedded C, UART, UDP, Python, Optical Sensing</p>
+          <ul>
+            <li>Designed and developed the firmware and software for a smart buoy that detects microplastics using a BPW34 photodiode array, covering data acquisition, sensor integration, wireless transmission and live visualization.</li>
+            <li>Wrote STM32F103C8T6 firmware in Embedded C (STM32CubeIDE) to read the photodiodes through a CD4067BE 16-channel multiplexer and TLC272 op-amp signal conditioning.</li>
+            <li>Sent data over UART to an ESP32 that combines BMP280, MPU6050 and NEO-6M GPS readings with the optical data, then transmitted it to a Python application over Wi-Fi using UDP.</li>
+            <li>Built the Python application for real-time sensor display, a photodiode-array heatmap and continuous CSV logging.</li>
+          </ul>
+          <p class="win">Best Hardware Project, Annual Day 2026. First place, Main Project Exhibition.</p>
+          <p class="links"><a href="https://github.com/1mbot/Major-Project-" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://doi.org/10.1109/INSPECT67393.2025.11350351" target="_blank" rel="noopener noreferrer">Related paper</a></p>
+        </details>
+
+        <details class="proj">
+          <summary><span class="t">Blind Person Visual Aid (AI-Based Smart Glasses)</span><span class="d">Sep - Nov 2025</span></summary>
+          <p class="tags">YOLOv8, OpenVINO, Computer Vision, Edge AI</p>
+          <ul>
+            <li>Developed assistive smart glasses for visually impaired users with real-time object detection, face recognition and audio feedback, using a client-server video processing pipeline with YOLOv8.</li>
+            <li>Created custom datasets (about 54k and 63k images), wrote scripts to convert OID-format data to YOLO format, and optimized inference with Intel OpenVINO via PyTorch-ONNX-IR model conversion.</li>
+            <li>Used TCP sockets to offload computation from the Raspberry Pi, with a Bluetooth audio pipeline that announces detected objects and recognized faces.</li>
+          </ul>
+          <p class="win">First place, AI PC Workshop Hackathon, SemiX Summit, IIT Bombay (Sep 2025).</p>
+          <p class="links"><a href="https://github.com/1mbot/OPENVINO_AIPC_HACK" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+        </details>
+
+        <details class="proj">
+          <summary><span class="t">Oscilloscope IOC (EPICS), TIFR</span><span class="d">Jan - Jun 2025</span></summary>
+          <p class="tags">EPICS, StreamDevice, SCPI, Python, PyEpics</p>
+          <ul>
+            <li>Developed an EPICS-based remote control interface for the Oscilloscope at the Pelletron Linac Facility.</li>
+            <li>Integrated EPICS StreamDevice oscilloscope support for automated multi-channel waveform acquisition with configurable update rates.</li>
+            <li>Implemented SCPI-based instrument communication via StreamDevice and real-time waveform visualization using Python and PyEpics.</li>
+          </ul>
+          <p class="links"><a href="https://github.com/1mbot/Oscilloscope-IOC" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://doi.org/10.1109/ICONAT66879.2025.11362674" target="_blank" rel="noopener noreferrer">Published paper</a></p>
+        </details>
+
+        <p class="more"><a href="https://github.com/1mbot" target="_blank" rel="noopener noreferrer">See the code on GitHub</a></p>
+      </div>
+    </section>
+
+    <section id="skills" class="block">
+      <h2>Skills</h2>
+      <div class="content">
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>C, C++, Python, Verilog, MicroPython</dd></div>
+          <div><dt>EDA and IDEs</dt><dd>STM32CubeIDE, Vivado, LTspice, Thonny</dd></div>
+          <div><dt>Frameworks</dt><dd>EPICS, ONNX, OpenVINO, MQTT</dd></div>
+          <div><dt>Tools</dt><dd>Linux, Git, VS Code, Jupyter, MATLAB</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="papers" class="block">
+      <h2>Papers</h2>
+      <div class="content">
+        <ul class="rows">
+          <li><span>EPICS-Based Modular Interfaces for Oscilloscope Integration in Particle Accelerator Systems. IEEE ICONAT 2025.</span><span class="pl"><a href="https://doi.org/10.1109/ICONAT66879.2025.11362674" target="_blank" rel="noopener noreferrer">DOI</a><a href="https://drive.google.com/drive/folders/1vOgGakI-D557Nhg4ik_TF_95ivbK35rR?usp=sharing" target="_blank" rel="noopener noreferrer">Files</a></span></li>
+          <li><span>In-Situ Detection of Microplastics in Water Bodies through Ray Optics Simulation and Intensity Mapping. IEEE INSPECT 2025.</span><span class="pl"><a href="https://doi.org/10.1109/INSPECT67393.2025.11350351" target="_blank" rel="noopener noreferrer">DOI</a><a href="https://drive.google.com/drive/folders/1dSyzQh8hrs8hPMPG1DyxglMwIRJycxtX?usp=sharing" target="_blank" rel="noopener noreferrer">Files</a></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="awards" class="block">
+      <h2>Awards and education</h2>
+      <div class="content two">
+        <div>
+          <h3>Recognition</h3>
+          <ul class="plain">
+            <li>Best Hardware Project, SPIT Annual Day 2026 <a href="https://drive.google.com/file/d/1MEPXtV9q5uIC0cEhKcTyNAUWhnBqBpSS/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Certificate</a></li>
+            <li>First place, SPIT Main Project Exhibition (May 2026) <a href="https://drive.google.com/file/d/1IRXDcnLhNjiW4v877u4SxQTKGzKNpFKj/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Certificate</a></li>
+            <li>First place, AI PC Workshop Hackathon, IIT Bombay (Sep 2025) <a href="https://drive.google.com/file/d/1Cb11GztpGIJU8CQEwXyZ94kk8acMF3v1/view?usp=sharing" target="_blank" rel="noopener noreferrer">Certificate</a></li>
+            <li>Finalist, SAKEC Chipmonk Hackathon 2026 <a href="https://drive.google.com/file/d/1PdVoCXpJsEuH3stdBxry2GOHjS65kllP/view?usp=sharing" target="_blank" rel="noopener noreferrer">Certificate</a></li>
+            <li>ISWDP Level 1 (IISc, Synopsys, Samsung), 97.86 percentile <a href="https://drive.google.com/file/d/1NYj7fNrVSO9iIkJTNelvxgzrdcdTN_A4/view?usp=sharing" target="_blank" rel="noopener noreferrer">Certificate</a></li>
+            <li>IngotSemi VLSI Orientation Program, SPIT <a href="https://drive.google.com/file/d/1ixQiEgOnZgt4HiUIZXqETViGwM_LK1v0/view?usp=sharing" target="_blank" rel="noopener noreferrer">Certificate</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <ul class="plain">
+            <li><b>B.Tech, Electronics and Telecommunication</b><br />Sardar Patel Institute of Technology, 2022 - 2026, CGPA 8.94</li>
+            <li><b>Minors in Management</b><br />SPJIMR, 2024 - 2026</li>
+            <li><b>HSC Science</b>, 82.67%. <b>SSC</b>, 93.60%</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>Let's talk chips, firmware or hardware.</h2>
+    <p class="flinks"><a href="mailto:joshiameya4@gmail.com">joshiameya4@gmail.com</a><a href="tel:+919004061999">+91 90040 61999</a><a href="https://www.linkedin.com/in/ameya-joshi-extc" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/1mbot" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    <p>Kalyan, Thane, Maharashtra</p>
+    <p class="small">&copy; <span id="year"></span> Ameya Joshi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
