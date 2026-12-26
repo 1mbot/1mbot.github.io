@@ -8,9 +8,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="boot" aria-hidden="true"><b>AJ</b><i></i></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="progress" aria-hidden="true"></div>
   <header class="bar">
     <a class="logo" href="#top">Ameya Joshi</a>
     <nav aria-label="Primary">
@@ -20,37 +25,35 @@
       <a href="#papers">Papers</a>
       <a href="#awards">Awards</a>
       <a href="#contact">Contact</a>
+      <button id="theme" type="button">Change colors</button>
     </nav>
   </header>
 
   <main id="top">
     <section class="hero">
       <div class="hero-text">
-        <h1>I build chips, boards and the software that talks to them.</h1>
-        <p>Electronics and Telecommunication graduate from SPIT Mumbai, working across VLSI, FPGA, embedded firmware and edge AI.</p>
+        <h1>Ameya Joshi</h1>
+        <p class="role">Electronics and Telecommunication Engineer · B.Tech, SPIT Mumbai</p>
+        <p>I build chips, boards and the software that talks to them: Verilog and FPGA designs, STM32 firmware, EPICS instrument control and edge AI.</p>
         <div class="actions">
-          <a class="btn solid" href="https://github.com/1mbot" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/ameya-joshi-extc" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="btn" href="mailto:joshiameya4@gmail.com">Email</a>
-          <a class="btn" href="resume/AMEYA_JOSHI_CV.pdf" download>Download CV</a>
+          <a class="btn solid" href="resume/AMEYA_JOSHI_CV.pdf" download><i class="fa-solid fa-download"></i>Resume</a>
+          <a class="btn" href="https://github.com/1mbot" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i>GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/ameya-joshi-extc" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i>LinkedIn</a>
+          <a class="btn" href="mailto:joshiameya4@gmail.com"><i class="fa-regular fa-envelope"></i>Email</a>
         </div>
       </div>
-
-      <figure class="chip" aria-label="Ameya Joshi drawn as an integrated circuit package">
-        <ul class="pins left">
-          <li><span>VLSI</span></li><li><span>RISC-V</span></li><li><span>FPGA</span></li><li><span>Verilog</span></li>
-        </ul>
-        <div class="die">
-          <i class="dot"></i>
-          <strong>Ameya Joshi</strong>
-          <span>AJ - 2026</span>
-          <small>B.Tech E&amp;TC, CGPA 8.94</small>
-        </div>
-        <ul class="pins right">
-          <li><span>Edge AI</span></li><li><span>EPICS</span></li><li><span>STM32</span></li><li><span>Python</span></li>
-        </ul>
+      <figure class="chip" aria-label="A processor labelled AJ with my focus areas around it">
+        <ul class="pins left"><li>VLSI</li><li>RISC-V</li><li>FPGA</li><li>Verilog</li></ul>
+        <div class="stage" aria-hidden="true"><div class="board">
+          <i class="plinth" style="--z:-42px"></i><i class="plinth" style="--z:-39px"></i><i class="plinth" style="--z:-36px"></i><i class="plinth" style="--z:-33px"></i><i class="plinth" style="--z:-30px"></i><i class="plinth" style="--z:-27px"></i><i class="plinth" style="--z:-24px"></i><i class="plinth" style="--z:-21px"></i><i class="plinth" style="--z:-18px"></i><i class="plinth" style="--z:-15px"></i><i class="plinth" style="--z:-12px"></i><i class="plinth" style="--z:-9px"></i><i class="plinth" style="--z:-6px"></i><i class="plinth" style="--z:-3px"></i><i class="pkg" style="--z:2px"></i><i class="pkg" style="--z:5px"></i><i class="pkg" style="--z:8px"></i><i class="pkg" style="--z:11px"></i><i class="pkg" style="--z:14px"></i><i class="pkg" style="--z:17px"></i><i class="pkg" style="--z:20px"></i><i class="pkg" style="--z:23px"></i>
+          <i class="legs"></i><i class="flow"></i>
+          <i class="cap" style="--z:26px"></i><i class="cap" style="--z:29px"></i><i class="cap" style="--z:32px"></i><i class="cap" style="--z:35px"></i><i class="cap" style="--z:38px"></i><i class="cap" style="--z:41px"></i>
+          <div class="die-core">AJ</div>
+        </div></div>
+        <ul class="pins right"><li>Edge AI</li><li>EPICS</li><li>STM32</li><li>Python</li></ul>
       </figure>
     </section>
+    <div class="stats"><div><b data-n="5">5</b><span>projects</span></div><div><b data-n="3">3</b><span>conference papers</span></div><div><b data-n="8.94">8.94</b><span>B.Tech CGPA</span></div></div>
 
     <section id="experience" class="block">
       <h2>Experience</h2>
@@ -67,14 +70,6 @@
             <li>Wrote SCPI instrument communication and a live waveform viewer in Python with PyEpics.</li>
             <li>Helped bring up a Red Pitaya (Zynq-7010) data acquisition system for gamma-ray detectors and learned time-coincidence measurement.</li>
           </ul>
-        </article>
-        <article class="entry">
-          <header>
-            <h3>Student Mentor, New Beginnings Mentorship Program</h3>
-            <p class="when">2024 - 2025, SPIT Mumbai</p>
-          <p class="links"><a href="https://drive.google.com/file/d/1Se79gaUOziDc7YeqN53yO-mvJZs4xxrV/view?usp=sharing" target="_blank" rel="noopener noreferrer">Certificate</a></p>
-          </header>
-          <ul><li>Guided junior undergraduates through academics and the transition into college.</li></ul>
         </article>
       </div>
     </section>
